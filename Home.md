@@ -1,7 +1,8 @@
 Welcome to the KompicsToolbox wiki!
 
-## Simulator
+## Simulator (under construction)
 Current event types:
+
 1. External Simulator Driver Events - (node create/kill, network change, external msgs to nodes, terminate). They result in new Internal Simulator Driver Events
 2. Internal Simulator Driver Events
 3. Simulator delayed events - timers and network msgs
