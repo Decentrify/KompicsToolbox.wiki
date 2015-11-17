@@ -18,5 +18,6 @@ TimedController
 Currently it looks a bit hacky and will soon be refactored to annotations on handlers.
 
 Important:
+
 1. All components receive a TimedControllerBuilder in their init, and are required to call the register method that will give them, their own local TimedController
 2. All handlers are required to call the advance method as the first thing happening in the handler. Hidden handlers(Start...) are unfortunately included.
